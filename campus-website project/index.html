@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Registration Form</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Nanjing University of Information Science & Technology</h1>
+    <h2>Student Registration Form</h2>
+
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="registration-form.html">Registration</a>
+    </p>
+
+    <h3>Personal Information</h3>
+
+    <form action="submit-form.html" method="get">
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name"><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter a password"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <label for="major">Select Your Major:</label><br>
+        <select id="major" name="major">
+            <option value="Computer Science">Computer Science</option>
+            <option value="Environmental Science">Environmental Science</option>
+            <option value="Business Administration">Business Administration</option>
+            <option value="Physics">Physics</option>
+        </select><br><br>
+
+        <label>Skills (choose all that apply):</label><br>
+        <input type="checkbox" id="coding" name="skills" value="coding">
+        <label for="coding">Coding</label><br>
+        <input type="checkbox" id="design" name="skills" value="design">
+        <label for="design">Design</label><br>
+        <input type="checkbox" id="writing" name="skills" value="writing">
+        <label for="writing">Writing</label><br>
+        <input type="checkbox" id="public_speaking" name="skills" value="public_speaking">
+        <label for="public_speaking">Public Speaking</label><br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+    </form>
+    <br><br>
+    <a href="login.html"><button type="button">Go to Login Page</button></a>
+    <div class="container">
+    <h3>Current Semester Course Schedule</h3>
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Instructor</th>
+                    <th>Time</th>
+                    <th>Location</th>
+                </tr>
+                <tr>
+                    <td>Data Structures and Algorithms</td>
+                    <td>Prof. Li</td>
+                    <td>Monday 8:00 - 9:40</td>
+                    <td>Building A, Room 201</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2025 Campus Website. All rights reserved.</p>
+    </footer>
+<p class="hide-with-visibility">This paragraph is hidden but space is reserved.</p>
+<p class="hide-with-display">This paragraph is completely hidden.</p>
+<div class="fixed-nav">Navigation Bar (Fixed)</div>
+
+<div class="relative-box">
+    This box is positioned relatively.
+</div>
+
+<div class="absolute-box">
+    This box is positioned absolutely.
+</div>
+<img src="images/campus.jpg" alt="Campus" class="float-left">
+<p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+    ...
+</p>
+<img src="images/campus.jpg" alt="Campus" class="rotate-image float-left">
+
+<button class="transform-hover">Hover Me</button>
+<h2 class="fade-in">Welcome to the Campus Information Center</h2>
+<div class="card">
+    <h4>Student Club</h4>
+    <p>Join the Computer Science Club today!</p>
+</div>
+</body>
+</html>
